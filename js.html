@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Form Mata Kuliah</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;
+    text-align: center;
+}
+
+h1{
+    color: #0d47a1;
+}
+
+form{
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+input{
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #90caf9;
+}
+
+button{
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #0d47a1;
+}
+
+#hasil{
+    margin-top: 20px;
+    font-weight: bold;
+    color: #0d47a1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Form Input Mata Kuliah</h1>
+
+<form id="formMatkul">
+
+<label>Mata Kuliah :</label><br>
+<input type="text" id="matkul" required>
+<br><br>
+
+<label>Jumlah SKS :</label><br>
+<input type="number" id="sks" min="1" required>
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<h2>Data yang telah disubmit</h2>
+<div id="hasil"></div>
+
+<!-- Internal Javascript -->
+<script>
+alert("Selamat datang di form input mata kuliah");
+</script>
+
+<!-- External Javascript -->
+<script src="script.js"></script>
+
+</body>
+</html>
